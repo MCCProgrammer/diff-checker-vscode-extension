@@ -2,7 +2,7 @@
 
 Compare two texts side by side, right inside VS Code. Changed lines face each other and only the words that changed are highlighted, in your theme's diff colours. Ignore whitespace, case or blank lines with one click, and open the result in VS Code's diff editor when you need it.
 
-[![VS Code Marketplace](https://img.shields.io/visual-studio-marketplace/v/MCCProgrammer.diff-checker?label=VS%20Code%20Marketplace&logo=visualstudiocode&style=flat-square&color=1f2328)](https://marketplace.visualstudio.com/items?itemName=MCCProgrammer.diff-checker)
+[![VS Code Marketplace](https://img.shields.io/endpoint?url=https%3A%2F%2Fextpulse.mccprogrammer.com%2Fp%2Fmccprogrammer%2Fextensions%2F2%2Fmarketplace%2Fversion.json&label=VS%20Code%20Marketplace&logo=visualstudiocode&style=flat-square&color=1f2328)](https://marketplace.visualstudio.com/items?itemName=MCCProgrammer.diff-checker)
 [![Open VSX](https://img.shields.io/open-vsx/v/MCCProgrammer/diff-checker?label=Open%20VSX&logo=eclipseide&style=flat-square&color=1f2328)](https://open-vsx.org/extension/MCCProgrammer/diff-checker)
 [![Total installs](https://img.shields.io/endpoint?url=https%3A%2F%2Fextpulse.mccprogrammer.com%2Fp%2Fmccprogrammer%2Fextensions%2F2%2Fbadge.json&label=total%20installs&style=flat-square&color=1f2328)](https://extpulse.mccprogrammer.com/p/mccprogrammer)
 
